@@ -23,7 +23,7 @@ Will display help menu:
 
 This will run tests on small files to validate correctness of computations. This entire program was built with test driven development in mind, assuring the validity of the analytics
 
-`spark-submit test-analytics` 
+`spark-submit test_analytics.py` 
 
 ## Test files
 
